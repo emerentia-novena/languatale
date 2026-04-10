@@ -19,3 +19,6 @@ LanguaTale is a story-based language learning web application. It allows users t
 2. Start Django development server
    ```bash
    python manage.py runserver
+
+
+<img width="1438" height="760" alt="Screenshot 2026-04-10 at 23 32 39" src="https://github.com/user-attachments/assets/b080c874-cee9-40fb-8cf9-f0437d0ec9ec" />
